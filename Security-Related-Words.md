@@ -26,3 +26,6 @@
 * slow
 * freeze
 * hang
+* stuck
+* reboot
+* useless
