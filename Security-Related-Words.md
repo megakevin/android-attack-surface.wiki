@@ -10,6 +10,7 @@
 * scam
 
 # OTHER
+* rely
 * problem
 * uninstall
 * lag
