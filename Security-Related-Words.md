@@ -1,31 +1,34 @@
 # WORDS
-* Unsafe
-* Glitch
-* Rooted
-* Permission
-* Unlock
-* Crash
-* Pop up
-* Ad
-* scam
+* Unsafe -> unsaf
+* Glitch -> glitch
+* Rooted -> root
+* Permission -> permiss
+* Unlock -> unlock
+* Crash -> crash
+* Pop up -> pop
+* Ad -> ad
+* advertisement -> advertis
+* scam -> scam
+* privacy -> privaci
+* risk -> risk
 
 # OTHER
-* rely
-* problem
-* uninstall
-* lag
-* rip off
-* waste
-* fix
-* bad
-* work
-* properly
-* bug
-* buggy
-* error
-* slow
-* freeze
-* hang
-* stuck
-* reboot
-* useless
+* rely -> reli
+* problem -> problem
+* uninstall -> uninstal
+* lag -> lag
+* rip off -> rip
+* waste -> wast
+* fix -> fix
+* bad -> bad
+* work -> work
+* properly -> proper
+* bug -> bug
+* buggy -> buggi
+* error -> error
+* slow -> slow
+* freeze -> freez
+* hang -> hang
+* stuck -> stuck
+* reboot -> reboot
+* useless -> useless
